@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EQUITAS</title>
+
+  <!-- Font Awesome & Bootstrap first -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Your custom CSS LAST -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid">
+      <!-- Logo -->
+      <a class="navbar-brand" href="index2.html">
+        <img src="images/logo.png" alt="Logo" />
+         EQUITAS
+      </a>
+
+      <!-- Burger Menu (Offcanvas Trigger) -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNav"
+        aria-controls="offcanvasNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Normal Navbar Links for large screens -->
+      <div class="collapse navbar-collapse justify-content-end d-none d-lg-block" id="mainNav">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index2.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<section class="course-details">
+  <div class="course-container">
+    <img src="/images/advanced primivera.jpg" alt="Advanced Planning Using Primavera P6">
+    <div class="course-info">
+      <h1>Advanced Planning Using Primavera P6</h1>
+      <p>
+        This advanced course is designed for professionals who already have a basic understanding of Primavera P6 
+        and want to enhance their skills in managing complex projects. It focuses on advanced scheduling, 
+        earned value analysis, resource optimization, and multi-project management.
+      </p>
+
+      <h3>Course Objectives</h3>
+      <ul>
+        <li>Master advanced features and techniques of Primavera P6.</li>
+        <li>Manage multiple projects and complex dependencies efficiently.</li>
+        <li>Apply resource leveling, optimization, and earned value management.</li>
+        <li>Generate professional reports and dashboards for project tracking.</li>
+      </ul>
+
+       <div class="course-info-flex">
+  <div class="topics">
+    <h3>Topics Covered</h3>
+    <ul>
+      <li>Cost and Categories of Cost</li>
+      <li>Break Even Analysis</li>
+      <li>Cost Accounting and Budgeting</li>
+      <li>Managing Budgets and Cash Flows</li>
+      <li>Principles of Economics</li>
+      <li>Depreciation Techniques</li>
+      <li>Time Value of Money</li>
+    </ul>
+  </div>
+
+  <div class="details">
+    <h3>Course Details</h3>
+    <ul>
+      <li><strong>Duration:</strong> 18 Hours</li>
+      <li><strong>Level:</strong> Intermediate</li>
+      <li><strong>Language:</strong> English</li>
+      <li><strong>Instructor:</strong> Eng. Moh’d Kamal</li>
+    </ul>
+  </div>
+</div>
+
+      <a href="contact.html" class="btn">Enroll Now</a>
+      <a href="courses.html" class="btn back-btn">← Back to Courses</a>
+    </div>
+  </div>
+</section>
+
+<section class="course-breakdown">
+  <h2>Course Breakdown</h2>
+
+  <button class="accordion">Day 1 – Advanced Scheduling Concepts</button>
+  <div class="panel">
+    <p>Deep dive into advanced scheduling features, critical path optimization, and activity coding.</p>
+  </div>
+
+  <button class="accordion">Day 2 – Resource Management & Leveling</button>
+  <div class="panel">
+    <p>Resource allocation, analysis, and applying leveling techniques for better utilization.</p>
+  </div>
+
+  <button class="accordion">Day 3 – Earned Value Management</button>
+  <div class="panel">
+    <p>Integrating cost and schedule performance analysis using EVM principles in Primavera P6.</p>
+  </div>
+
+  <button class="accordion">Day 4 – Reporting & Multi-Project Control</button>
+  <div class="panel">
+    <p>Generating advanced dashboards, managing multiple projects, and analyzing portfolio performance.</p>
+  </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h3>EQUITAS</h3>
+            <p>Enhancing skills in Contracts, Planning, Procurement & Project Management</p>
+        </div>
+        <div class="footer-center">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index2.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-right">
+            <h4>Contact Us</h4>
+            <p>Email: info@equitasias.com</p>
+            <p>Phone: +74976622156<br>+74936624021</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 EQUITAS. All rights reserved.</p>
+</footer>
+<!-- ===== Offcanvas Menu for Mobile ===== -->
+  <div
+    class="offcanvas offcanvas-end"
+    tabindex="-1"
+    id="offcanvasNav"
+    aria-labelledby="offcanvasNavLabel"
+  >
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasNavLabel">Menu</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index2.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+
+
+<!-- BURGER MENUE -->
+ <script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navMenu = document.querySelector('.navbar ul');
+
+  if (menuToggle && navMenu) {
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      navMenu.classList.toggle('active');
+    });
+  }
+</script>
+
+<!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Navbar Scroll Effect -->
+  <script>
+    window.addEventListener("scroll", function () {
+      const navbar = document.querySelector(".navbar");
+      if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+      } else {
+        navbar.classList.remove("scrolled");
+      }
+    });
+  </script>
+
+
+<script>
+  const acc = document.querySelectorAll(".accordion");
+  acc.forEach(button => {
+    button.addEventListener("click", () => {
+      button.classList.toggle("active");
+      const panel = button.nextElementSibling;
+      if (panel.style.display === "block") {
+        panel.style.display = "none";
+      } else {
+        panel.style.display = "block";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
